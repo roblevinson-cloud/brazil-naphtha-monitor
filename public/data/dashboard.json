@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:26:34-03:00",
+  "generated_at": "2026-12-11T02:54:35-03:00",
   "clearance_through": "2026-10-31",
   "arrivals": [
     {
@@ -8,7 +8,7 @@
       "status": "discharging",
       "eta": "2026-12-04T18:00:00-03:00",
       "etb": "2026-12-08T00:00:00-03:00",
-      "etd": "2026-12-09T00:00:00-03:00",
+      "etd": "2026-12-10T00:00:00-03:00",
       "port": "Aratu-Candeias · BA",
       "terminal": "TPG",
       "cargo_tonnes": 59760.484,
@@ -25,7 +25,7 @@
       "status": "anchored",
       "eta": "2026-12-01T14:00:00-03:00",
       "etb": "2026-12-11T00:00:00-03:00",
-      "etd": "2026-12-13T00:00:00-03:00",
+      "etd": "2026-12-12T00:00:00-03:00",
       "port": "Aratu-Candeias · BA",
       "terminal": "TPG",
       "cargo_tonnes": 27600.0,
@@ -40,9 +40,9 @@
       "id": "571202026",
       "vessel": "TWEED",
       "status": "scheduled",
-      "eta": "2026-12-11T10:00:00-03:00",
-      "etb": "2026-12-16T00:00:00-03:00",
-      "etd": "2026-12-17T00:00:00-03:00",
+      "eta": "2026-12-11T13:00:00-03:00",
+      "etb": "2026-12-21T00:00:00-03:00",
+      "etd": "2026-12-22T00:00:00-03:00",
       "port": "Aratu-Candeias · BA",
       "terminal": "TPG",
       "cargo_tonnes": 27600.0,
@@ -51,6 +51,23 @@
       "cargo_origin": null,
       "vessel_flag": "Marshall Islands",
       "fleet": "third_party",
+      "source": "CODEBA"
+    },
+    {
+      "id": "584112026",
+      "vessel": "BRIGHT FUTURE",
+      "status": "scheduled",
+      "eta": "2026-12-12T12:00:00-03:00",
+      "etb": "2026-12-24T00:00:00-03:00",
+      "etd": "2026-12-26T00:00:00-03:00",
+      "port": "Aratu-Candeias · BA",
+      "terminal": "TPG",
+      "cargo_tonnes": 57390.764,
+      "dwt_tonnes": 74999,
+      "operator": "Braskem S.A.",
+      "cargo_origin": null,
+      "vessel_flag": "Luxembourg",
+      "fleet": "future",
       "source": "CODEBA"
     }
   ],
@@ -1270,32 +1287,32 @@
       "name": "CODEBA Aratu line-up",
       "url": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
       "ok": true,
-      "fetched_at": "2026-12-10T07:26:34-03:00",
-      "checked_at": "2026-12-10T07:26:34-03:00",
+      "fetched_at": "2026-12-11T02:54:35-03:00",
+      "checked_at": "2026-12-11T02:54:35-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2024",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2024.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-10T07:26:34-03:00",
-      "checked_at": "2026-12-10T07:26:34-03:00",
+      "fetched_at": "2026-12-11T02:54:35-03:00",
+      "checked_at": "2026-12-11T02:54:35-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2025",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2025.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-10T07:26:34-03:00",
-      "checked_at": "2026-12-10T07:26:34-03:00",
+      "fetched_at": "2026-12-11T02:54:35-03:00",
+      "checked_at": "2026-12-11T02:54:35-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2026",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2026.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-10T07:26:34-03:00",
-      "checked_at": "2026-12-10T07:26:34-03:00",
+      "fetched_at": "2026-12-11T02:54:35-03:00",
+      "checked_at": "2026-12-11T02:54:35-03:00",
       "error": null
     }
   ]
