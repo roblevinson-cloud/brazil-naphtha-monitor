@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-13T20:50:33-03:00",
+  "generated_at": "2026-12-14T11:14:52-03:00",
   "clearance_through": "2026-10-31",
   "arrivals": [
-    {
-      "id": "569302026",
-      "vessel": "ISABELLA M II",
-      "status": "discharging",
-      "eta": "2026-12-01T14:00:00-03:00",
-      "etb": "2026-12-11T00:00:00-03:00",
-      "etd": "2026-12-12T00:00:00-03:00",
-      "port": "Aratu-Candeias · BA",
-      "terminal": "TPG",
-      "cargo_tonnes": 27600.0,
-      "dwt_tonnes": null,
-      "operator": "Braskem S.A.",
-      "cargo_origin": null,
-      "vessel_flag": "Liberia",
-      "fleet": "third_party",
-      "source": "CODEBA"
-    },
     {
       "id": "572932026",
       "vessel": "BLOOMING FUTURE",
@@ -37,9 +20,26 @@
       "source": "CODEBA"
     },
     {
+      "id": "594572026",
+      "vessel": "CLARITY",
+      "status": "scheduled",
+      "eta": "2026-12-18T12:00:00-03:00",
+      "etb": "",
+      "etd": "2026-12-20T00:00:00-03:00",
+      "port": "Aratu-Candeias · BA",
+      "terminal": "TPG",
+      "cargo_tonnes": 0.0,
+      "dwt_tonnes": null,
+      "operator": "Braskem S.A.",
+      "cargo_origin": null,
+      "vessel_flag": "Liberia",
+      "fleet": "third_party",
+      "source": "CODEBA"
+    },
+    {
       "id": "571202026",
       "vessel": "TWEED",
-      "status": "scheduled",
+      "status": "anchored",
       "eta": "2026-12-11T13:00:00-03:00",
       "etb": "2026-12-21T00:00:00-03:00",
       "etd": "2026-12-22T00:00:00-03:00",
@@ -56,7 +56,7 @@
     {
       "id": "584112026",
       "vessel": "BRIGHT FUTURE",
-      "status": "scheduled",
+      "status": "anchored",
       "eta": "2026-12-12T12:00:00-03:00",
       "etb": "2026-12-24T00:00:00-03:00",
       "etd": "2026-12-26T00:00:00-03:00",
@@ -426,6 +426,23 @@
       "operator": "Braskem S.A.",
       "cargo_origin": null,
       "vessel_flag": "Singapura",
+      "fleet": "third_party",
+      "source": "CODEBA"
+    },
+    {
+      "id": "569302026",
+      "vessel": "ISABELLA M II",
+      "status": "completed",
+      "eta": "2026-12-01T14:00:00-03:00",
+      "etb": "2026-12-11T00:00:00-03:00",
+      "etd": "2026-12-12T00:00:00-03:00",
+      "port": "Aratu-Candeias · BA",
+      "terminal": "TPG",
+      "cargo_tonnes": 27600.0,
+      "dwt_tonnes": null,
+      "operator": "Braskem S.A.",
+      "cargo_origin": null,
+      "vessel_flag": "Liberia",
       "fleet": "third_party",
       "source": "CODEBA"
     }
@@ -1287,32 +1304,32 @@
       "name": "CODEBA Aratu line-up",
       "url": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
       "ok": true,
-      "fetched_at": "2026-12-13T20:50:33-03:00",
-      "checked_at": "2026-12-13T20:50:33-03:00",
+      "fetched_at": "2026-12-14T11:14:52-03:00",
+      "checked_at": "2026-12-14T11:14:52-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2024",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2024.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-13T20:50:33-03:00",
-      "checked_at": "2026-12-13T20:50:33-03:00",
+      "fetched_at": "2026-12-14T11:14:52-03:00",
+      "checked_at": "2026-12-14T11:14:52-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2025",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2025.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-13T20:50:33-03:00",
-      "checked_at": "2026-12-13T20:50:33-03:00",
+      "fetched_at": "2026-12-14T11:14:52-03:00",
+      "checked_at": "2026-12-14T11:14:52-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2026",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2026.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-13T20:50:33-03:00",
-      "checked_at": "2026-12-13T20:50:33-03:00",
+      "fetched_at": "2026-12-14T11:14:52-03:00",
+      "checked_at": "2026-12-14T11:14:52-03:00",
       "error": null
     }
   ]
