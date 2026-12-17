@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T16:02:48-03:00",
-  "clearance_through": "2026-10-31",
+  "generated_at": "2026-12-17T20:39:25-03:00",
+  "clearance_through": "2026-11-30",
   "arrivals": [
     {
       "id": "572932026",
@@ -460,7 +460,7 @@
           "kt": 222.47491
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 58.528935
         }
       ],
@@ -478,7 +478,7 @@
           "kt": 274.462003
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 36.108936
         }
       ],
@@ -496,7 +496,7 @@
           "kt": 282.699778
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 37.561684
         }
       ],
@@ -514,7 +514,7 @@
           "kt": 169.922025
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 36.40079
         }
       ],
@@ -550,7 +550,7 @@
           "kt": 170.718379
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 35.073526
         }
       ],
@@ -568,7 +568,7 @@
           "kt": 115.621163
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 36.547741
         },
         {
@@ -612,7 +612,7 @@
           "kt": 171.72365
         },
         {
-          "name": "Canary Islands",
+          "name": "Spain",
           "kt": 34.365354
         },
         {
@@ -625,17 +625,35 @@
     {
       "month": 10,
       "label": "Oct",
-      "bahia_kt": 222.461054,
+      "bahia_kt": 222.645145,
       "rio_grande_do_sul_kt": 56.127951,
-      "total_kt": 278.589005,
+      "total_kt": 278.773096,
       "origins": [
         {
           "name": "United States",
-          "kt": 203.984993
+          "kt": 204.029314
         },
         {
-          "name": "Canary Islands",
-          "kt": 74.604012
+          "name": "Spain",
+          "kt": 74.743782
+        }
+      ],
+      "basis": "customs"
+    },
+    {
+      "month": 11,
+      "label": "Nov",
+      "bahia_kt": 116.901199,
+      "rio_grande_do_sul_kt": 53.972242,
+      "total_kt": 170.873441,
+      "origins": [
+        {
+          "name": "United States",
+          "kt": 144.61351
+        },
+        {
+          "name": "Argentina",
+          "kt": 26.259931
         }
       ],
       "basis": "customs"
@@ -1102,7 +1120,7 @@
     },
     {
       "year": 2026,
-      "clearance_through": "2026-10-31",
+      "clearance_through": "2026-11-30",
       "monthly": [
         {
           "month": 1,
@@ -1116,7 +1134,7 @@
               "kt": 222.47491
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 58.528935
             }
           ],
@@ -1134,7 +1152,7 @@
               "kt": 274.462003
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 36.108936
             }
           ],
@@ -1152,7 +1170,7 @@
               "kt": 282.699778
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 37.561684
             }
           ],
@@ -1170,7 +1188,7 @@
               "kt": 169.922025
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 36.40079
             }
           ],
@@ -1206,7 +1224,7 @@
               "kt": 170.718379
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 35.073526
             }
           ],
@@ -1224,7 +1242,7 @@
               "kt": 115.621163
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 36.547741
             },
             {
@@ -1268,7 +1286,7 @@
               "kt": 171.72365
             },
             {
-              "name": "Canary Islands",
+              "name": "Spain",
               "kt": 34.365354
             },
             {
@@ -1281,17 +1299,35 @@
         {
           "month": 10,
           "label": "Oct",
-          "bahia_kt": 222.461054,
+          "bahia_kt": 222.645145,
           "rio_grande_do_sul_kt": 56.127951,
-          "total_kt": 278.589005,
+          "total_kt": 278.773096,
           "origins": [
             {
               "name": "United States",
-              "kt": 203.984993
+              "kt": 204.029314
             },
             {
-              "name": "Canary Islands",
-              "kt": 74.604012
+              "name": "Spain",
+              "kt": 74.743782
+            }
+          ],
+          "basis": "customs"
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "bahia_kt": 116.901199,
+          "rio_grande_do_sul_kt": 53.972242,
+          "total_kt": 170.873441,
+          "origins": [
+            {
+              "name": "United States",
+              "kt": 144.61351
+            },
+            {
+              "name": "Argentina",
+              "kt": 26.259931
             }
           ],
           "basis": "customs"
@@ -1304,32 +1340,32 @@
       "name": "CODEBA Aratu line-up",
       "url": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
       "ok": true,
-      "fetched_at": "2026-12-17T16:02:48-03:00",
-      "checked_at": "2026-12-17T16:02:48-03:00",
+      "fetched_at": "2026-12-17T20:39:25-03:00",
+      "checked_at": "2026-12-17T20:39:25-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2024",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2024.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-17T16:02:48-03:00",
-      "checked_at": "2026-12-17T16:02:48-03:00",
+      "fetched_at": "2026-12-17T20:39:25-03:00",
+      "checked_at": "2026-12-17T20:39:25-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2025",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2025.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-17T16:02:48-03:00",
-      "checked_at": "2026-12-17T16:02:48-03:00",
+      "fetched_at": "2026-12-17T20:39:25-03:00",
+      "checked_at": "2026-12-17T20:39:25-03:00",
       "error": null
     },
     {
       "name": "ANP import clearances 2026",
       "url": "https://www.gov.br/anp/pt-br/assuntos/importacoes-e-exportacoes/arquivos-desembaracos/desembaraco-2026.xlsx",
       "ok": true,
-      "fetched_at": "2026-12-17T16:02:48-03:00",
-      "checked_at": "2026-12-17T16:02:48-03:00",
+      "fetched_at": "2026-12-17T20:39:25-03:00",
+      "checked_at": "2026-12-17T20:39:25-03:00",
       "error": null
     }
   ]
